@@ -48,19 +48,29 @@ MonoBehaviour:
   currentWave: 1
   waveDefinition: {fileID: 11400000, guid: 4510b7df82fcf2445a5bebffaefec473, type: 2}
   fallbackEnemies: []
-  spawnMode: 0
-  spawnShape: 0
+  spawnMode: 1
+  spawnShape: 2
   target: {fileID: 0}
   referenceCamera: {fileID: 0}
-  spawnPoints: []
+  spawnPoints:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   spawnBox:
     m_Center: {x: 0, y: 0, z: 0}
     m_Extent: {x: 10, y: 0, z: 10}
-  ringInnerRadius: 8
-  ringOuterRadius: 12
-  useNavMeshSampling: 0
-  navMeshSampleRadius: 2
-  usePooling: 1
+  ringInnerRadius: 20
+  ringOuterRadius: 40
+  useNavMeshSampling: 1
+  navMeshSampleRadius: 5
+  usePooling: 0
   pool: {fileID: 3126984560990129094}
   poolAutoExpand: 1
   treatInactiveAsDead: 1
@@ -72,7 +82,19 @@ MonoBehaviour:
       m_Calls: []
   onEnemySpawned:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   onAllEnemiesDefeated:
     m_PersistentCalls:
       m_Calls: []
