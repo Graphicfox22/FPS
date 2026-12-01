@@ -51,7 +51,7 @@ public class EnemyHealth : MonoBehaviour
 
         enemyColl.enabled = false;
 
-        GetComponentInChildren<Animator>().SetTrigger("Die");
+        GetComponent<Animator>().SetTrigger("Die");
     }
 
 }

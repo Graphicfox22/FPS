@@ -72,9 +72,9 @@ public class EnemyAI : MonoBehaviour
 
     private void ChaseTarget()
     {
-        GetComponentInChildren<Animator>().SetBool("Attack", false);
+        GetComponent<Animator>().SetBool("Attack", false);
 
-        GetComponentInChildren<Animator>().SetTrigger("Run");
+        GetComponent<Animator>().SetTrigger("Run");
         
 
         nma.SetDestination(target.position);
@@ -83,7 +83,7 @@ public class EnemyAI : MonoBehaviour
 
     private void AttackTarget()
     {
-        GetComponentInChildren<Animator>().SetBool("Attack", true);
+        GetComponent<Animator>().SetBool("Attack", true);
 
         // Temp for now to show that the enemy is attacking
         // print(name + " is attacking " + target.name);

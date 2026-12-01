@@ -65,14 +65,14 @@ ModelImporter:
       - time: 0.3258581
         functionName: Attack
         data: 
-        objectReferenceParameter: {instanceID: 0}
+        objectReferenceParameter: {fileID: 11500000, guid: 95e1e7b4a4343aa4da392c9a185ba796, type: 3}
         floatParameter: 0
         intParameter: 0
-        messageOptions: 0
+        messageOptions: 1
       - time: 0.6918355
-        functionName: NewEvent
+        functionName: Attack
         data: 
-        objectReferenceParameter: {instanceID: 0}
+        objectReferenceParameter: {fileID: 11500000, guid: 95e1e7b4a4343aa4da392c9a185ba796, type: 3}
         floatParameter: 0
         intParameter: 0
         messageOptions: 0
