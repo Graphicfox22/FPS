@@ -4,5 +4,6 @@ public enum AmmoType
 {
     Bullets,
     Shells,
-    Cells
+    Cells,
+    Keys
 }

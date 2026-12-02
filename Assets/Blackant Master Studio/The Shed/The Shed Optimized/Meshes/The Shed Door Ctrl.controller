@@ -49,8 +49,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 2026460862723927158, guid: a655e0f7e2374cc4b943524cf9cadc1b,
-    type: 3}
+  m_Motion: {fileID: 2026460862723927158, guid: a655e0f7e2374cc4b943524cf9cadc1b, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -77,8 +76,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: -1634803229000975388, guid: a655e0f7e2374cc4b943524cf9cadc1b,
-    type: 3}
+  m_Motion: {fileID: -1634803229000975388, guid: a655e0f7e2374cc4b943524cf9cadc1b, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -202,8 +200,33 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 3212819641316886793, guid: a655e0f7e2374cc4b943524cf9cadc1b,
-    type: 3}
+  m_Motion: {fileID: 3212819641316886793, guid: a655e0f7e2374cc4b943524cf9cadc1b, type: 3}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
+--- !u!1102 &-3409269171380425863
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Unlock
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 7400000, guid: 0fe0ee2bc9170b34ea694fac840f3e54, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -231,8 +254,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 4008373094183672933, guid: a655e0f7e2374cc4b943524cf9cadc1b,
-    type: 3}
+  m_Motion: {fileID: 4008373094183672933, guid: a655e0f7e2374cc4b943524cf9cadc1b, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -259,8 +281,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 6100991117783953692, guid: a655e0f7e2374cc4b943524cf9cadc1b,
-    type: 3}
+  m_Motion: {fileID: 6100991117783953692, guid: a655e0f7e2374cc4b943524cf9cadc1b, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -323,7 +344,7 @@ AnimatorController:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: The Shed Door Ctrl
-  serializedVersion: 5
+  serializedVersion: 6
   m_AnimatorParameters:
   - m_Name: Hit
     m_Type: 9
@@ -356,6 +377,7 @@ AnimatorController:
     m_IKPass: 0
     m_SyncedLayerAffectsTiming: 0
     m_Controller: {fileID: 9100000}
+  m_EvaluateTransitionsOnStart: 0
 --- !u!1101 &986699151648676417
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -403,8 +425,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: -8837453507569267043, guid: a655e0f7e2374cc4b943524cf9cadc1b,
-    type: 3}
+  m_Motion: {fileID: -8837453507569267043, guid: a655e0f7e2374cc4b943524cf9cadc1b, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -453,8 +474,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 5191343143475365035, guid: a655e0f7e2374cc4b943524cf9cadc1b,
-    type: 3}
+  m_Motion: {fileID: 5191343143475365035, guid: a655e0f7e2374cc4b943524cf9cadc1b, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -506,8 +526,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: 8106908646818965310, guid: a655e0f7e2374cc4b943524cf9cadc1b,
-    type: 3}
+  m_Motion: {fileID: 8106908646818965310, guid: a655e0f7e2374cc4b943524cf9cadc1b, type: 3}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
@@ -515,7 +534,7 @@ AnimatorState:
   m_TimeParameter: 
 --- !u!1107 &7354195134123215083
 AnimatorStateMachine:
-  serializedVersion: 6
+  serializedVersion: 7
   m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -546,6 +565,9 @@ AnimatorStateMachine:
   - serializedVersion: 1
     m_State: {fileID: 7163243232323216859}
     m_Position: {x: 400, y: 260, z: 0}
+  - serializedVersion: 1
+    m_State: {fileID: -3409269171380425863}
+    m_Position: {x: 435, y: 325, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions: []
   m_EntryTransitions: []
