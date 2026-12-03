@@ -22,19 +22,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -1.68
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.38
+      value: -3.4380035
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 12.5
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.82974076
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalRotation.x
@@ -42,7 +42,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0.5581489
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalRotation.z
@@ -54,7 +54,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 67.856
       objectReference: {fileID: 0}
     - target: {fileID: 5854363554621268796, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -96,7 +96,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6645959237488451664}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}

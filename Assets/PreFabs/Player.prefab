@@ -18,7 +18,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6843505378066406455
 Transform:
   m_ObjectHideFlags: 0
@@ -45,8 +45,8 @@ Light:
   serializedVersion: 13
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 50
-  m_Range: 30
+  m_Intensity: 20
+  m_Range: 25
   m_SpotAngle: 70
   m_InnerSpotAngle: 40
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -140,7 +140,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8a6bbff213cdcd4b93d81d2766c9721, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlashLightSystem
-  lightDecay: 0.1
+  lightDecay: 0.5
   angleDecay: 1
   minimumAngle: 40
 --- !u!1 &2178067688052049894
@@ -160,6 +160,8 @@ GameObject:
   - component: {fileID: 9174888278324127582}
   - component: {fileID: 696080506910859209}
   - component: {fileID: 3494815543340813395}
+  - component: {fileID: 7036780797339502462}
+  - component: {fileID: 4010375536367616129}
   m_Layer: 8
   m_Name: Player
   m_TagString: Player
@@ -221,9 +223,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 55919ac34a26952479f3fc91f777b2fa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MoveSpeed: 4
+  MoveSpeed: 0
   SprintSpeed: 6
-  RotationSpeed: 1
+  RotationSpeed: 0
   SpeedChangeRate: 10
   JumpHeight: 1.2
   Gravity: -15
@@ -387,13 +389,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Ammo
   ammoSlots:
   - ammoType: 0
-    ammoAmount: 10
+    ammoAmount: 0
   - ammoType: 1
-    ammoAmount: 5
+    ammoAmount: 0
   - ammoType: 2
-    ammoAmount: 25
+    ammoAmount: 0
   - ammoType: 3
-    ammoAmount: 4
+    ammoAmount: 0
 --- !u!114 &696080506910859209
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -406,7 +408,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 958d9a29344b76847a5d59e962d77ce4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  hitPoints: 100
+  hitPoints: 1
 --- !u!114 &3494815543340813395
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -420,7 +422,33 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DisplayDamage
   impactCanvas: {fileID: 0}
-  impactTime: 0.3
+  impactTime: 0.5
+--- !u!114 &7036780797339502462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2178067688052049894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a0a7cf9603414c4886d892bbbd5f15c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeathHandler
+  gameOverUi: {fileID: 0}
+--- !u!114 &4010375536367616129
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2178067688052049894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a0a7cf9603414c4886d892bbbd5f15c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeathHandler
+  gameOverUi: {fileID: 0}
 --- !u!1 &2778347232718537560
 GameObject:
   m_ObjectHideFlags: 0
@@ -437,7 +465,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &3019256488174379369
 Transform:
   m_ObjectHideFlags: 0
@@ -681,8 +709,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Weapon
   FPCamera: {fileID: 0}
-  range: 0.1
-  shotCooldown: 1
+  range: 1
+  shotCooldown: 0.5
   ammoType: 3
   ammo: {fileID: 9174888278324127582}
   damage: 250
