@@ -28,7 +28,13 @@ public class Weapon : MonoBehaviour
 
     [SerializeField] private GameObject hitEffect;
 
-    [SerializeField] TextMeshProUGUI ammoText; 
+    [SerializeField] TextMeshProUGUI ammoText;
+
+    [SerializeField] private AudioClip[] pistolSoundClips;
+
+    [SerializeField] private AudioClip[] shotgunSoundClips;
+
+    [SerializeField] private AudioClip[] smgSoundClips;
 
     // Runs once when the object loads.
     void Awake()
@@ -83,6 +89,20 @@ public class Weapon : MonoBehaviour
     {
         if(ammo.GetCurrentAmmo(ammoType) > 0)
         {
+            if(ammoType == AmmoType.Bullets)
+            {
+                SoundFXManager.instance.PlayRandomSoundFXCLip(pistolSoundClips, transform, 1f);
+            }
+
+            else if (ammoType == AmmoType.Shells)
+            {
+                SoundFXManager.instance.PlayRandomSoundFXCLip(shotgunSoundClips, transform, 1f);
+            }
+
+            else if (ammoType == AmmoType.Cells)
+            {
+                SoundFXManager.instance.PlayRandomSoundFXCLip(smgSoundClips, transform, 1f);
+            }
             ProcessRaycast();
 
             PlayMuzzleFlash();

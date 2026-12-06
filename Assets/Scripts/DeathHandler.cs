@@ -22,7 +22,7 @@ public class DeathHandler : MonoBehaviour
     {
         gameOverUi.enabled = true;
 
-        Time.timeScale = 1;
+        Time.timeScale = 0;
         
         Cursor.lockState = CursorLockMode.None;
 

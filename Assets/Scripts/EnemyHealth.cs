@@ -6,6 +6,8 @@ public class EnemyHealth : MonoBehaviour
     // How much damage the enemy can take before it dies.
     [SerializeField] float hitPoints = 100f;
 
+    [SerializeField] private AudioClip[] damageSoundClips;
+
     // True once the enemy has died. Other scripts check it through IsDead().
     public bool isDead = false;
     // The enemy's collider, which gets turned off when the enemy dies.
@@ -28,6 +30,8 @@ public class EnemyHealth : MonoBehaviour
     public void TakeDamage(float damage)
     {
         BroadcastMessage("OnDamageTaken");
+
+        SoundFXManager.instance.PlayRandomSoundFXCLip(damageSoundClips, transform, 1f);
 
         hitPoints -= damage;
 

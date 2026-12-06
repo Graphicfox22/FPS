@@ -24,6 +24,7 @@ public class EnemyAI : MonoBehaviour
         nma = GetComponent<NavMeshAgent>();
 
         health = GetComponent<EnemyHealth>();
+
     }
 
 
@@ -101,6 +102,7 @@ public class EnemyAI : MonoBehaviour
     public void OnDamageTaken()
     {
         isProvoked = true;
+
     }
 
     void OnDrawGizmosSelected()

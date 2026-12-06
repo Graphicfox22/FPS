@@ -6,6 +6,8 @@ public class EnemyAttack : MonoBehaviour
 
     [SerializeField] float damage = 40f;
 
+    [SerializeField] private AudioClip[] attackSoundClips;
+
     void Start()
     {
         target = FindAnyObjectByType<PlayerHealth>();
@@ -20,6 +22,8 @@ public class EnemyAttack : MonoBehaviour
 
         //print("Ouch.");
         target.TakeDamage(damage);
+
+        SoundFXManager.instance.PlayRandomSoundFXCLip(attackSoundClips, transform, 1f);
 
         target.GetComponent<DisplayDamage>().ShowDamageImpact();
     }
