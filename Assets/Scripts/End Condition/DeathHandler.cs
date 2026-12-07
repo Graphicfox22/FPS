@@ -1,0 +1,39 @@
+using UnityEngine;
+using StarterAssets;
+
+public class DeathHandler : MonoBehaviour
+{
+    [SerializeField] Canvas gameOverUi;
+
+    void Start()
+    {
+        if(GetComponent<FirstPersonController>().enabled == true)
+        {
+            gameOverUi.enabled = false;
+        }
+        
+        else
+        {
+            gameOverUi.enabled = true;
+        }
+    }
+
+    public void ProcessDeath()
+    {
+        gameOverUi.enabled = true;
+
+        Time.timeScale = 0;
+        
+        Cursor.lockState = CursorLockMode.None;
+
+        Cursor.visible = true;
+
+        GetComponent<FirstPersonController>().enabled = false;
+
+        GetComponent<StarterAssetsInputs>().cursorLocked = false;
+
+        GetComponent<Ammo>().enabled = false;
+    }
+        
+
+}
