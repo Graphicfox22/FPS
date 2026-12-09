@@ -136,4 +136,4 @@ CapsuleCollider:
   m_Radius: 2.277781
   m_Height: 3.2981691
   m_Direction: 1
-  m_Center: {x: -0.09317219, y: 0.47497958, z: -0.00696069}
+  m_Center: {x: 0, y: 0, z: 0}

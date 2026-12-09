@@ -5,6 +5,9 @@ public class ItemCollector : MonoBehaviour
 {
     private void Start()
     {
+
+        Time.timeScale = 1f;
+
         victoryScreenUI.SetActive(false);
 
         GetComponent<FirstPersonController>().enabled = true;
@@ -38,7 +41,7 @@ public class ItemCollector : MonoBehaviour
         {
             victoryScreenUI.SetActive(true);
 
-            Time.timeScale = 1f;
+            Time.timeScale = 0f;
 
             Cursor.lockState = CursorLockMode.None;
 

@@ -135,8 +135,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 221a1a356863191479b64d561dc2762b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BatteryPickup
-  restoreAngle: 70
-  addIntensity: 3
+  restoreAngle: 100
+  addIntensity: 10
 --- !u!135 &6975166426271103525
 SphereCollider:
   m_ObjectHideFlags: 0

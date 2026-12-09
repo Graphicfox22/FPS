@@ -30,7 +30,7 @@ PrefabInstance:
       objectReference: {fileID: 8300000, guid: c25bd31188a0c44148a188f5c09772e7, type: 3}
     - target: {fileID: 5152962075052178184, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_Speed
-      value: 5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5152962075052178184, guid: 7f5239ec1580a3c46a028300bdd5c251, type: 3}
       propertyPath: m_StoppingDistance
